@@ -215,7 +215,7 @@ cd test-cases && python3 -m robot weibo_test.robot
 # 指定输出目录和日志级别
 cd test-cases && python3 -m robot --outputdir results --loglevel DEBUG weibo_test.robot
 
-cd test-cases && python3 -m robot --outputdir results --recursive . 2>&1
+cd test-cases && python3 -m robot --outputdir results $(find . -name "*.robot") 2>&1
 ```
 
 ### 查看测试报告
