@@ -34,3 +34,5 @@ node_modules
 .cache/
 .parcel-cache/
 .claude/
+.session_cookies.json
+test-cases/**/results/
